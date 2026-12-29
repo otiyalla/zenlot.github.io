@@ -113,6 +113,8 @@
       <li>Trade journals</li>
       <li>Trade logs</li>
       <li>User-generated account data</li>
+      <li>Journal attachments (photos and screenshots)</li>
+      <li>Imported broker report files</li>
     </ul>
   </section>
 
@@ -132,10 +134,12 @@
   <section>
     <h2>Retention Period</h2>
     <p>
-      Deleted data is removed from active systems after processing.
-      Backup and security-related records may be retained for up to
-      <strong>30 days</strong> before permanent deletion unless otherwise
-      required by law.
+      <!-- LEGAL-REVIEW (SCRUM-104): no purge job exists for security logs, and backup retention is not set in code; pick periods. -->
+      When you delete your account, it is scheduled for deletion in
+      <strong>30 days</strong>, and you can cancel during that time.
+      After 30 days, your account and the data listed above are permanently deleted.
+      Security records, such as sign-in and account deletion events, may be kept
+      after deletion to investigate security issues and prevent fraud.
     </p>
   </section>
 

@@ -113,6 +113,8 @@
       <li>Journaux de transactions</li>
       <li>Logs de trades</li>
       <li>Données de compte générées par l'utilisateur</li>
+      <li>Pièces jointes du journal (photos et captures d'écran)</li>
+      <li>Fichiers de rapports de courtier importés</li>
     </ul>
   </section>
 
@@ -132,9 +134,12 @@
   <section>
     <h2>Période de conservation</h2>
     <p>
-      Les données supprimées sont retirées des systèmes actifs après traitement.
-      Les enregistrements de sauvegarde et de sécurité peuvent être conservés jusqu'à
-      <strong>30 jours</strong> avant suppression définitive, sauf obligation légale contraire.
+      <!-- LEGAL-REVIEW (SCRUM-104): no purge job exists for security logs, and backup retention is not set in code; pick periods. -->
+      Lorsque vous supprimez votre compte, sa suppression est prévue dans
+      <strong>30 jours</strong>, et vous pouvez l'annuler pendant ce délai.
+      Après 30 jours, votre compte et les données ci-dessus sont supprimés définitivement.
+      Les registres de sécurité, comme les connexions et la suppression du compte, peuvent
+      être conservés après la suppression pour enquêter sur les problèmes de sécurité et prévenir la fraude.
     </p>
   </section>
 

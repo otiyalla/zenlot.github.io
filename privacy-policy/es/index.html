@@ -85,98 +85,101 @@
 </header>
 
 <main>
-  <p class="meta"><strong>Última actualización:</strong> 8 de marzo de 2026</p>
+  <!-- LEGAL-REVIEW (SCRUM-104): draft for review. Set the real effective date, and have a lawyer review before publishing. Keep in step with the in-app texts. -->
+  <p class="meta"><strong>Última actualización:</strong> 29 de diciembre de 2026</p>
 
-  <p>
-    Zenlot («nosotros», «nuestro» o «nos») opera la aplicación móvil Zenlot y los servicios relacionados (el «Servicio»).
-    Esta Política de privacidad explica cómo recopilamos, usamos, divulgamos y protegemos su información cuando utiliza nuestra aplicación.
-  </p>
-
-  <p>
-    Al utilizar el Servicio, usted acepta la recopilación y el uso de la información de acuerdo con esta Política de privacidad.
-  </p>
+  <p>Zenlot es una app de diario de trading y gestión de riesgo operada por un empresario individual en Ontario, Canadá («Zenlot», «nosotros»). Esta política explica qué información personal recopilamos cuando usas la app Zenlot, el sitio zenlot.net y los servicios relacionados, por qué la recopilamos, con quién la compartimos y qué opciones tienes. Tratamos la información personal conforme a la Ley de Protección de Información Personal y Documentos Electrónicos de Canadá (PIPEDA).</p>
 
   <h2>1. Información que recopilamos</h2>
 
-  <p>Al crear una cuenta, podemos recopilar la siguiente información personal:</p>
+  <p>Recopilamos la información que nos das y cierta información sobre cómo usas Zenlot:</p>
 
   <ul>
-    <li>Nombre</li>
-    <li>Apellido</li>
-    <li>Dirección de correo electrónico</li>
+    <li>Datos de la cuenta: tu nombre y apellido, correo electrónico y contraseña (solo guardamos un hash seguro de la contraseña), y ajustes como idioma, zona horaria, tema y divisa de la cuenta.</li>
+    <li>Datos de trading que introduces: operaciones, saldo de la cuenta, ajustes de riesgo, planes de trading, listas de verificación previas, entradas del diario, reflexiones y etiquetas.</li>
+    <li>Adjuntos del diario: fotos y capturas de pantalla que eliges adjuntar. Zenlot pide acceso a la cámara o a las fotos solo cuando adjuntas un archivo.</li>
+    <li>Informes de bróker importados: si importas un informe de historial de MetaTrader 4 (MT4), leemos sus operaciones, el servidor de tu bróker, la divisa de la cuenta y un número de cuenta enmascarado. No guardamos tu número de cuenta completo, solo un código protegido de un solo sentido que nos permite reconocer la misma cuenta la próxima vez.</li>
+    <li>Datos técnicos y del dispositivo: versión de la app, tipo de dispositivo, sistema operativo, token de notificaciones push, y la dirección IP y los datos del dispositivo o navegador registrados en eventos de seguridad de la cuenta.</li>
+    <li>Datos de uso y diagnóstico: funciones que usas, informes de fallos y errores, y datos de rendimiento (ver Análisis y diagnóstico más abajo).</li>
+    <li>Los mensajes que nos envías, como comentarios y solicitudes de soporte.</li>
   </ul>
 
-  <p>Esta información es necesaria para crear y administrar su cuenta de usuario.</p>
+  <h2>2. Cómo usamos tu información</h2>
 
-  <h2>2. Analítica</h2>
-
-  <p>
-    Zenlot utiliza la herramienta de analítica Mixpanel para comprender cómo los usuarios interactúan con la aplicación y para mejorar la experiencia general del usuario.
-  </p>
-
-  <p>
-    Los datos analíticos pueden incluir información como el uso de las funciones y la interacción con distintas partes de la aplicación.
-  </p>
-
-  <h2>3. Cómo utilizamos la información</h2>
-
-  <p>Utilizamos la información recopilada para:</p>
+  <p>Usamos tu información para:</p>
 
   <ul>
-    <li>Crear y administrar las cuentas de usuario</li>
-    <li>Proporcionar y mantener las funcionalidades de la aplicación</li>
-    <li>Mejorar el rendimiento de la aplicación y la experiencia del usuario</li>
-    <li>Analizar cómo se utiliza la aplicación</li>
-    <li>Enviar correos electrónicos esenciales relacionados con la cuenta</li>
+    <li>Hacer funcionar tu cuenta y las funciones de Zenlot, como las comprobaciones de riesgo, los análisis, los informes, el calendario y tu diario.</li>
+    <li>Redactar el coaching con IA y los comentarios de riesgo de tus operaciones.</li>
+    <li>Procesar las importaciones de operaciones que inicias.</li>
+    <li>Enviar correos de la cuenta, como verificación del correo, restablecimiento de contraseña, alertas de seguridad y avisos de eliminación de la cuenta, y enviar correos de marketing solo si das tu consentimiento.</li>
+    <li>Enviar las notificaciones push que activas.</li>
+    <li>Entender cómo se usa Zenlot, corregir problemas y mejorar la app.</li>
+    <li>Proteger las cuentas, prevenir el fraude y el abuso, y cumplir nuestras obligaciones legales.</li>
   </ul>
 
-  <h2>4. Comunicaciones por correo electrónico</h2>
+  <p>No vendemos tu información personal. Zenlot no muestra anuncios ni usa rastreadores publicitarios.</p>
 
-  <p>Zenlot puede enviar a los usuarios correos electrónicos relacionados con su cuenta, entre ellos:</p>
+  <h2>3. Coaching con IA</h2>
 
+  <!-- LEGAL-REVIEW: confirm the providers' current API data-use terms. -->
+  <p>Para redactar el coaching y los comentarios de riesgo que ves en la app, enviamos los datos pertinentes de la operación, del cálculo de riesgo, del plan de trading y del resumen de comportamiento a nuestros proveedores de IA, Anthropic (principal) y OpenAI (respaldo). No incluimos tu nombre ni tu correo electrónico. Estos proveedores tratan los datos en nuestro nombre para generar tus comentarios y, según sus condiciones de uso comercial de sus API, no los usan para entrenar sus modelos. Los mensajes de coaching se generan automáticamente y tienen fines exclusivamente educativos.</p>
+
+  <h2>4. Análisis y diagnóstico</h2>
+
+  <p>Usamos Mixpanel para entender cómo se usa Zenlot. Mixpanel recibe eventos de la app (por ejemplo, qué pantallas y funciones usas), tu ID de cuenta y tu correo electrónico, y ajustes como idioma, zona horaria, región y divisa de la cuenta. En una muestra de sesiones en iOS y Android, Mixpanel también graba cómo se usan las pantallas (repetición de sesión). El texto, las imágenes y el contenido web se ocultan en estas grabaciones, y la grabación se detiene mientras la app siga abierta en cuanto abres un adjunto del diario.</p>
+
+  <p>Usamos Sentry para encontrar y corregir errores. Sentry recibe informes de fallos y errores, datos de rendimiento y tu ID de cuenta, y puede recibir una breve repetición de la pantalla en torno a un error, con el texto y las imágenes ocultos. Eliminamos de estos informes los tokens de inicio de sesión y los enlaces a archivos privados.</p>
+
+  <h2>5. Con quién compartimos información</h2>
+
+  <p>Compartimos información personal solo con proveedores de servicios que nos ayudan a operar Zenlot, y solo en la medida que cada uno necesita:</p>
+
+  <!-- LEGAL-REVIEW: name the transactional email provider once confirmed. -->
   <ul>
-    <li>Correos de bienvenida</li>
-    <li>Verificación de la dirección de correo electrónico</li>
-    <li>Correos de restablecimiento de contraseña</li>
-    <li>Confirmación de eliminación de cuenta</li>
-    <li>Notificaciones de cancelación de cuenta</li>
+    <li>Amazon Web Services (servidores) y Prisma (alojamiento de la base de datos)</li>
+    <li>Cloudflare (almacenamiento de adjuntos e informes importados, y el sitio zenlot.net)</li>
+    <li>Anthropic y OpenAI (coaching con IA)</li>
+    <li>Mixpanel (análisis y repetición de sesión) y Sentry (informes de errores)</li>
+    <li>Nuestro proveedor de envío de correos (correos de la cuenta) y Loops (correos de marketing, solo si das tu consentimiento)</li>
+    <li>Expo, Apple y Google (notificaciones push)</li>
   </ul>
 
-  <p>Zenlot no envía correos electrónicos de marketing ni promocionales.</p>
+  <p>También podemos divulgar información cuando la ley lo exija, o para proteger los derechos, la seguridad y la protección de nuestros usuarios y de Zenlot.</p>
 
-  <h2>5. Publicidad</h2>
+  <h2>6. Dónde se guarda tu información</h2>
 
-  <p>
-    Zenlot no muestra anuncios y no utiliza tecnologías de seguimiento publicitario.
-  </p>
+  <!-- LEGAL-REVIEW: confirm the regions each provider stores data in. -->
+  <p>Nuestros proveedores de servicios pueden guardar o tratar tu información fuera de Canadá, incluso en Estados Unidos. En ese caso, tu información queda sujeta a las leyes de ese país, y sus tribunales y autoridades podrían acceder a ella.</p>
 
-  <h2>6. Pagos</h2>
+  <h2>7. Correos electrónicos</h2>
+
+  <p>Enviamos los correos de la cuenta que necesitas para usar Zenlot, como la verificación del correo, el restablecimiento de contraseña, las alertas de seguridad y los avisos de eliminación de la cuenta. Los correos de marketing, como novedades del producto y consejos de trading, son opcionales. Solo los enviamos si das tu consentimiento, y puedes darte de baja en cualquier momento en Preferencias de correo o con el enlace para darte de baja de cada correo de marketing. Para estos correos solo compartimos con Loops tu correo electrónico, un ID de cuenta y tus elecciones.</p>
+
+  <h2>8. El sitio zenlot.net y las cookies</h2>
+
+  <p>El sitio zenlot.net cuenta las visitas a páginas sin cookies (la página, la plataforma de tu dispositivo y tu país, no tu dirección IP). La página de importación zenlot.net/import usa una sola cookie segura y estrictamente necesaria que mantiene tu sesión abierta solo para la función de importación. Al cerrar sesión en esa página termina la sesión. No usamos cookies publicitarias ni de seguimiento.</p>
+
+  <h2>9. Pagos</h2>
 
   <p>
     Zenlot no vende productos ni servicios y no procesa pagos.
   </p>
 
-  <h2>7. Compartición de datos</h2>
+  <h2>10. Cuánto tiempo guardamos la información</h2>
 
-  <p>
-    Zenlot no vende, alquila ni intercambia información personal con terceros.
-  </p>
+  <!-- LEGAL-REVIEW: no purge job exists for security logs; pick a period. -->
+  <p>Guardamos tu información mientras tu cuenta esté abierta. Cuando eliminas tu cuenta, tienes 30 días para cambiar de opinión. Después, tu cuenta y los datos vinculados, incluidas las operaciones, los diarios y los adjuntos, se eliminan de forma permanente. Los archivos de informes importados se eliminan en cuanto se procesan o se cancela la importación. Algunos registros de seguridad pueden conservarse después de eliminar una cuenta. La Política de Retención de Datos de la app tiene los detalles. Consulta <a href="/account-deletion/es/">cómo eliminar tu cuenta</a>.</p>
 
-  <p>
-    La información solo puede compartirse cuando sea necesario para operar el servicio o cuando la ley lo exija.
-  </p>
+  <h2>11. Seguridad de los datos</h2>
 
-  <h2>8. Conservación de los datos</h2>
+  <p>Usamos medidas técnicas y organizativas para proteger tu información, como conexiones cifradas, contraseñas con hash y almacenamiento privado de archivos. Ningún sistema es completamente seguro, por lo que no podemos garantizar una seguridad absoluta.</p>
 
-  <p>
-    La información personal se conserva únicamente durante el tiempo necesario para prestar el servicio.
-  </p>
+  <h2>12. Tus opciones y derechos</h2>
 
-  <p>
-    Los usuarios pueden solicitar la eliminación de su cuenta y de sus datos personales en cualquier momento.
-  </p>
+  <p>Puedes ver y actualizar la mayor parte de tu información en la app, elegir qué notificaciones y correos de marketing recibes, y eliminar tu cuenta desde tu perfil. También puedes pedirnos acceso a la información personal que tenemos sobre ti, pedir que la corrijamos o retirar tu consentimiento, con los límites que fije la ley, escribiendo a <a class="email" href="mailto:info@zenlot.net">info@zenlot.net</a>. Según dónde vivas, la ley local puede darte otros derechos, y los respetaremos cuando se apliquen.</p>
 
-  <h2>9. Derechos de privacidad</h2>
+  <p>Si no estás conforme con cómo tratamos tu solicitud, puedes contactar con la Oficina del Comisionado de Privacidad de Canadá.</p>
 
   <h3>Derechos del RGPD (usuarios europeos)</h3>
 
@@ -202,24 +205,12 @@
 
   <p>Zenlot no vende datos personales.</p>
 
-  <h2>10. Privacidad de los menores</h2>
+  <h2>13. Menores</h2>
 
-  <p>
-    Zenlot no está destinado a menores de 13 años.
-  </p>
+  <!-- LEGAL-REVIEW: minimum age is a proposal (was under 13); confirm. -->
+  <p>Zenlot está pensado para adultos. No recopilamos a sabiendas información personal de menores de 18 años. Si crees que un menor nos ha dado información personal, contáctanos y la eliminaremos.</p>
 
-  <p>
-    No recopilamos conscientemente información personal de menores.
-  </p>
-
-  <h2>11. Seguridad de los datos</h2>
-
-  <p>
-    Implementamos medidas técnicas y organizativas razonables para proteger su información personal.
-    Sin embargo, ningún sistema es completamente seguro.
-  </p>
-
-  <h2>12. Aviso legal financiero</h2>
+  <h2>14. Aviso legal financiero</h2>
 
   <p>
     Zenlot es una herramienta de gestión de riesgos y de análisis diseñada para traders.
@@ -237,7 +228,7 @@
     Todas las analíticas y herramientas proporcionadas en la aplicación tienen únicamente fines informativos y educativos.
   </p>
 
-  <h2>13. Aviso sobre los datos de mercado</h2>
+  <h2>15. Aviso sobre los datos de mercado</h2>
 
   <p>
     Zenlot puede mostrar datos de mercado obtenidos de proveedores de datos externos.
@@ -256,22 +247,14 @@
     Zenlot no se hace responsable de las pérdidas financieras derivadas de la confianza en los datos de mercado mostrados en la aplicación.
   </p>
 
-  <h2>14. Cambios en esta Política de privacidad</h2>
+  <h2>16. Cambios en esta política</h2>
 
-  <p>
-    Podemos actualizar esta Política de privacidad ocasionalmente.
-    Cualquier cambio se publicará en esta página con una fecha de revisión actualizada.
-  </p>
+  <p>Podemos actualizar esta política de vez en cuando. Cuando lo hagamos, cambiaremos la fecha al inicio de esta página y te avisaremos de los cambios importantes en la app o por correo.</p>
 
-  <h2>15. Contáctenos</h2>
+  <h2>17. Contacto</h2>
 
-  <p>
-    Si tiene preguntas sobre esta Política de privacidad, puede contactarnos:
-  </p>
+  <p>Para preguntas o solicitudes sobre esta política o tu información personal, escribe a <a class="email" href="mailto:info@zenlot.net">info@zenlot.net</a>.</p>
 
-  <p>
-    Correo electrónico: <span class="email">info@zenlot.net</span>
-  </p>
 </main>
 
 <footer>© 2026 Zenlot</footer>

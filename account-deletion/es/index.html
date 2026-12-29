@@ -113,6 +113,8 @@
       <li>Diarios de operaciones</li>
       <li>Registros de operaciones</li>
       <li>Datos de la cuenta generados por el usuario</li>
+      <li>Adjuntos del diario (fotos y capturas de pantalla)</li>
+      <li>Archivos de informes de bróker importados</li>
     </ul>
   </section>
 
@@ -132,9 +134,12 @@
   <section>
     <h2>Período de conservación</h2>
     <p>
-      Los datos eliminados se retiran de los sistemas activos después de su procesamiento.
-      Los registros de copias de seguridad y de seguridad pueden conservarse hasta
-      <strong>30 días</strong> antes de su eliminación definitiva, salvo que la ley exija lo contrario.
+      <!-- LEGAL-REVIEW (SCRUM-104): no purge job exists for security logs, and backup retention is not set in code; pick periods. -->
+      Cuando elimina su cuenta, su eliminación se programa para dentro de
+      <strong>30 días</strong>, y puede cancelarla durante ese tiempo.
+      Pasados 30 días, su cuenta y los datos indicados arriba se eliminan de forma permanente.
+      Los registros de seguridad, como los inicios de sesión y la eliminación de la cuenta, pueden
+      conservarse después de la eliminación para investigar problemas de seguridad y prevenir el fraude.
     </p>
   </section>
 
