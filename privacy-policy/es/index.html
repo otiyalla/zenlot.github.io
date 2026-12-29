@@ -97,8 +97,9 @@
   <ul>
     <li>Datos de la cuenta: tu nombre y apellido, correo electrónico y contraseña (solo guardamos un hash seguro de la contraseña), y ajustes como idioma, zona horaria, tema y divisa de la cuenta.</li>
     <li>Datos de trading que introduces: operaciones, saldo de la cuenta, ajustes de riesgo, planes de trading, listas de verificación previas, entradas del diario, reflexiones y etiquetas.</li>
-    <li>Adjuntos del diario: fotos y capturas de pantalla que eliges adjuntar. Zenlot pide acceso a la cámara o a las fotos solo cuando adjuntas un archivo.</li>
-    <li>Informes de bróker importados: si importas un informe de historial de MetaTrader 4 (MT4), leemos sus operaciones, el servidor de tu bróker, la divisa de la cuenta y un número de cuenta enmascarado. No guardamos tu número de cuenta completo, solo un código protegido de un solo sentido que nos permite reconocer la misma cuenta la próxima vez.</li>
+    <li>Adjuntos del diario: fotos, capturas de pantalla y archivos PDF que eliges adjuntar. Zenlot solicita acceso a la cámara o a las fotos cuando adjuntas un archivo desde esas fuentes.</li>
+    <li>Informes de bróker importados: cuando la importación MT4 está disponible y subes un informe de historial, el archivo original puede contener tu número de cuenta de bróker completo, el nombre del bróker, la divisa y los datos de las operaciones. Guardamos temporalmente el archivo original para procesarlo. Los registros normalizados de la importación conservan el número enmascarado y un identificador protegido de un solo sentido para reconocer la misma cuenta, no el número completo.</li>
+    <li>Exportación de informes: cuando esté disponible, puedes solicitar un archivo Excel (XLSX) con los datos seleccionados del historial de operaciones, diario, calendario o análisis para el intervalo de fechas elegido. Registramos la solicitud y guardamos el archivo generado en un espacio privado de Cloudflare R2. Enviamos un enlace de descarga al correo verificado de tu cuenta de Zenlot. El enlace por sí mismo da acceso sin iniciar sesión, es válido hasta 24 horas y se invalida si se solicita eliminar tu cuenta o si cambia el correo o las credenciales. Guarda el enlace en privado. Las copias descargadas quedan bajo tu control.</li>
     <li>Datos técnicos y del dispositivo: versión de la app, tipo de dispositivo, sistema operativo, token de notificaciones push, y la dirección IP y los datos del dispositivo o navegador registrados en eventos de seguridad de la cuenta.</li>
     <li>Datos de uso y diagnóstico: funciones que usas, informes de fallos y errores, y datos de rendimiento (ver Análisis y diagnóstico más abajo).</li>
     <li>Los mensajes que nos envías, como comentarios y solicitudes de soporte.</li>
@@ -112,6 +113,7 @@
     <li>Hacer funcionar tu cuenta y las funciones de Zenlot, como las comprobaciones de riesgo, los análisis, los informes, el calendario y tu diario.</li>
     <li>Redactar el coaching con IA y los comentarios de riesgo de tus operaciones.</li>
     <li>Procesar las importaciones de operaciones que inicias.</li>
+    <li>Generar los informes que solicitas y enviar el enlace de descarga al correo verificado de tu cuenta.</li>
     <li>Enviar correos de la cuenta, como verificación del correo, restablecimiento de contraseña, alertas de seguridad y avisos de eliminación de la cuenta, y enviar correos de marketing solo si das tu consentimiento.</li>
     <li>Enviar las notificaciones push que activas.</li>
     <li>Entender cómo se usa Zenlot, corregir problemas y mejorar la app.</li>
@@ -138,7 +140,7 @@
   <!-- LEGAL-REVIEW: name the transactional email provider once confirmed. -->
   <ul>
     <li>Amazon Web Services (servidores) y Prisma (alojamiento de la base de datos)</li>
-    <li>Cloudflare (almacenamiento de adjuntos e informes importados, y el sitio zenlot.net)</li>
+    <li>Cloudflare (almacenamiento privado de adjuntos, informes importados y archivos Excel generados, y el sitio zenlot.net)</li>
     <li>Anthropic y OpenAI (coaching con IA)</li>
     <li>Mixpanel (análisis y repetición de sesión) y Sentry (informes de errores)</li>
     <li>Nuestro proveedor de envío de correos (correos de la cuenta) y Loops (correos de marketing, solo si das tu consentimiento)</li>
@@ -154,7 +156,7 @@
 
   <h2>7. Correos electrónicos</h2>
 
-  <p>Enviamos los correos de la cuenta que necesitas para usar Zenlot, como la verificación del correo, el restablecimiento de contraseña, las alertas de seguridad y los avisos de eliminación de la cuenta. Los correos de marketing, como novedades del producto y consejos de trading, son opcionales. Solo los enviamos si das tu consentimiento, y puedes darte de baja en cualquier momento en Preferencias de correo o con el enlace para darte de baja de cada correo de marketing. Para estos correos solo compartimos con Loops tu correo electrónico, un ID de cuenta y tus elecciones.</p>
+  <p>Enviamos los correos de la cuenta que necesitas para usar Zenlot, como verificación del correo, restablecimiento de contraseña, alertas de seguridad, avisos de eliminación de la cuenta y enlaces de descarga solicitados. Los correos de marketing, como novedades del producto y consejos de trading, son opcionales. Solo los enviamos si das tu consentimiento, y puedes darte de baja en cualquier momento en Preferencias de correo o con el enlace para darte de baja de cada correo de marketing. Para estos correos solo compartimos con Loops tu correo electrónico, un ID de cuenta y tus elecciones.</p>
 
   <h2>8. El sitio zenlot.net y las cookies</h2>
 
@@ -169,7 +171,7 @@
   <h2>10. Cuánto tiempo guardamos la información</h2>
 
   <!-- LEGAL-REVIEW: no purge job exists for security logs; pick a period. -->
-  <p>Guardamos tu información mientras tu cuenta esté abierta. Cuando eliminas tu cuenta, tienes 30 días para cambiar de opinión. Después, tu cuenta y los datos vinculados, incluidas las operaciones, los diarios y los adjuntos, se eliminan de forma permanente. Los archivos de informes importados se eliminan en cuanto se procesan o se cancela la importación. Algunos registros de seguridad pueden conservarse después de eliminar una cuenta. La Política de Retención de Datos de la app tiene los detalles. Consulta <a href="/account-deletion/es/">cómo eliminar tu cuenta</a>.</p>
+  <p>Guardamos los datos de tu cuenta mientras esté abierta. Cuando solicitas eliminarla, tienes 30 días para cancelar la solicitud. Tras ese plazo, Zenlot procesa la eliminación permanente de la cuenta y los registros asociados de su base de datos. Los archivos vinculados y los contactos de marketing se eliminan mediante tareas en segundo plano que pueden reintentarse, por lo que las copias externas pueden tardar más en desaparecer. Los informes importados se eliminan normalmente después de procesarlos o cancelar la importación; los que admiten reintentos pueden mantenerse hasta que el proceso termine o caduque, y las eliminaciones fallidas se reintentan. Las vistas previas de importaciones no confirmadas caducan normalmente después de 24 horas. Los enlaces de exportación Excel caducan como máximo a las 24 horas, y se programa la eliminación de los archivos, con comprobaciones y reintentos. Los metadatos de la solicitud de exportación se eliminan normalmente después de 30 días si se eliminó el archivo, o al eliminar la cuenta. Los registros de limpieza pueden conservarse hasta confirmar la eliminación del archivo. Algunos registros de seguridad, copias de seguridad y datos de proveedores pueden conservarse por motivos legales u operativos legítimos. La Política de Retención de Datos de la app tiene los detalles. Consulta <a href="/account-deletion/es/">cómo eliminar tu cuenta</a>.</p>
 
   <h2>11. Seguridad de los datos</h2>
 
@@ -177,7 +179,7 @@
 
   <h2>12. Tus opciones y derechos</h2>
 
-  <p>Puedes ver y actualizar la mayor parte de tu información en la app, elegir qué notificaciones y correos de marketing recibes, y eliminar tu cuenta desde tu perfil. También puedes pedirnos acceso a la información personal que tenemos sobre ti, pedir que la corrijamos o retirar tu consentimiento, con los límites que fije la ley, escribiendo a <a class="email" href="mailto:info@zenlot.net">info@zenlot.net</a>. Según dónde vivas, la ley local puede darte otros derechos, y los respetaremos cuando se apliquen.</p>
+  <p>Puedes ver y actualizar la mayor parte de tu información en la app, elegir qué notificaciones y correos de marketing recibes, y eliminar tu cuenta desde tu perfil. También puedes pedirnos acceso a la información personal que tenemos sobre ti, pedir que la corrijamos o retirar tu consentimiento, con los límites que fije la ley, escribiendo a <a class="email" href="mailto:support@zenlot.net">support@zenlot.net</a>. Según dónde vivas, la ley local puede darte otros derechos, y los respetaremos cuando se apliquen.</p>
 
   <p>Si no estás conforme con cómo tratamos tu solicitud, puedes contactar con la Oficina del Comisionado de Privacidad de Canadá.</p>
 
@@ -253,7 +255,7 @@
 
   <h2>17. Contacto</h2>
 
-  <p>Para preguntas o solicitudes sobre esta política o tu información personal, escribe a <a class="email" href="mailto:info@zenlot.net">info@zenlot.net</a>.</p>
+  <p>Para preguntas o solicitudes sobre esta política o tu información personal, escribe a <a class="email" href="mailto:support@zenlot.net">support@zenlot.net</a>.</p>
 
 </main>
 

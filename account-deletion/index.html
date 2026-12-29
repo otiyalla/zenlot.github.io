@@ -81,7 +81,6 @@
     <h2>Delete Your Zenlot Account</h2>
     <p>
       Users can request deletion of their Zenlot account and associated data directly within the app.
-      This page is provided for Google Play Store compliance requirements.
     </p>
 
     <div class="callout">
@@ -93,6 +92,7 @@
         <li>Select <strong>Delete Account</strong>.</li>
         <li>Follow the confirmation steps shown in the app.</li>
       </ol>
+      <p>To cancel during the 30-day grace period, sign in and go to Profile → Account Actions → Cancel Deletion.</p>
     </div>
   </section>
 
@@ -100,7 +100,7 @@
     <h2>Delete Trade Journals and Trade Logs</h2>
     <p>
       Users may delete individual trade journals and trade logs at any time by
-      clicking the <strong>Delete</strong> button on the specific entry.
+      using the <strong>Delete</strong> action on the specific entry. When deleting a trade with a note, follow the displayed options to keep or delete the note. Files no longer linked to a retained entry are scheduled for cleanup.
     </p>
   </section>
 
@@ -113,8 +113,9 @@
       <li>Trade journals</li>
       <li>Trade logs</li>
       <li>User-generated account data</li>
-      <li>Journal attachments (photos and screenshots)</li>
-      <li>Imported broker report files</li>
+      <li>Journal attachments (photos, screenshots and PDF files)</li>
+      <li>Imported broker report files and import history, if you used import</li>
+      <li>Generated Excel reports and export request records, if you used export</li>
     </ul>
   </section>
 
@@ -137,7 +138,7 @@
       <!-- LEGAL-REVIEW (SCRUM-104): no purge job exists for security logs, and backup retention is not set in code; pick periods. -->
       When you delete your account, it is scheduled for deletion in
       <strong>30 days</strong>, and you can cancel during that time.
-      After 30 days, your account and the data listed above are permanently deleted.
+      After that grace period, Zenlot processes permanent deletion of your account and associated database records. File and external-provider cleanup can take additional time while deletion jobs retry. If you have used the email marketing service, we request removal of your provider contact and verify the removal.
       Security records, such as sign-in and account deletion events, may be kept
       after deletion to investigate security issues and prevent fraud.
     </p>
@@ -146,8 +147,8 @@
   <section>
     <h2>Need Help?</h2>
     <p>
-      If you are unable to access the app, contact us at
-      <span class="email">info@zenlot.net</span>
+      To request account deletion without access to the app, or for help with a pending deletion, contact us at
+      <a class="email" href="mailto:support@zenlot.net">support@zenlot.net</a>
     </p>
   </section>
 

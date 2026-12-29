@@ -81,7 +81,6 @@
     <h2>Eliminar su cuenta de Zenlot</h2>
     <p>
       Los usuarios pueden solicitar la eliminación de su cuenta de Zenlot y de los datos asociados directamente desde la aplicación.
-      Esta página se proporciona para cumplir con los requisitos de conformidad de Google Play Store.
     </p>
 
     <div class="callout">
@@ -93,6 +92,7 @@
         <li>Seleccione <strong>Eliminar cuenta</strong>.</li>
         <li>Siga los pasos de confirmación que se muestran en la aplicación.</li>
       </ol>
+      <p>Para cancelar durante el plazo de 30 días, inicie sesión y vaya a Perfil → Acciones de la cuenta → Cancelar eliminación.</p>
     </div>
   </section>
 
@@ -100,7 +100,7 @@
     <h2>Eliminar diarios de operaciones y registros de operaciones</h2>
     <p>
       Los usuarios pueden eliminar diarios de operaciones y registros de operaciones individuales en cualquier momento
-      haciendo clic en el botón <strong>Eliminar</strong> de la entrada correspondiente.
+      mediante la acción <strong>Eliminar</strong> de la entrada correspondiente. Al eliminar una operación con una nota, siga las opciones para conservar o eliminar la nota. Se programa la eliminación de los archivos que ya no están vinculados a una entrada conservada.
     </p>
   </section>
 
@@ -113,8 +113,9 @@
       <li>Diarios de operaciones</li>
       <li>Registros de operaciones</li>
       <li>Datos de la cuenta generados por el usuario</li>
-      <li>Adjuntos del diario (fotos y capturas de pantalla)</li>
-      <li>Archivos de informes de bróker importados</li>
+      <li>Adjuntos del diario (fotos, capturas de pantalla y archivos PDF)</li>
+      <li>Archivos de informes de bróker importados e historial de importaciones, si se utilizaron</li>
+      <li>Informes Excel generados y solicitudes de exportación, si se utilizaron</li>
     </ul>
   </section>
 
@@ -137,7 +138,7 @@
       <!-- LEGAL-REVIEW (SCRUM-104): no purge job exists for security logs, and backup retention is not set in code; pick periods. -->
       Cuando elimina su cuenta, su eliminación se programa para dentro de
       <strong>30 días</strong>, y puede cancelarla durante ese tiempo.
-      Pasados 30 días, su cuenta y los datos indicados arriba se eliminan de forma permanente.
+      Después de ese plazo, Zenlot procesa la eliminación permanente de la cuenta y los registros asociados en su base de datos. Los archivos y los datos de proveedores externos pueden tardar más en eliminarse si hay que reintentar la limpieza. Si ha usado el correo de marketing, solicitamos la eliminación de su contacto al proveedor y verificamos dicha eliminación.
       Los registros de seguridad, como los inicios de sesión y la eliminación de la cuenta, pueden
       conservarse después de la eliminación para investigar problemas de seguridad y prevenir el fraude.
     </p>
@@ -146,8 +147,8 @@
   <section>
     <h2>¿Necesita ayuda?</h2>
     <p>
-      Si no puede acceder a la aplicación, contáctenos en
-      <span class="email">info@zenlot.net</span>
+      Para solicitar la eliminación de la cuenta sin acceso a la aplicación, u obtener ayuda con una eliminación pendiente, contáctenos en
+      <a class="email" href="mailto:support@zenlot.net">support@zenlot.net</a>
     </p>
   </section>
 

@@ -97,8 +97,9 @@
   <ul>
     <li>Données de compte : vos prénom et nom, votre adresse courriel et votre mot de passe (nous ne conservons qu'un hachage sécurisé du mot de passe), ainsi que vos réglages comme la langue, le fuseau horaire, le thème et la devise du compte.</li>
     <li>Données de trading que vous saisissez : transactions, solde du compte, paramètres de risque, plans de trading, listes de vérification avant transaction, entrées de journal, réflexions et étiquettes.</li>
-    <li>Pièces jointes du journal : photos et captures d'écran que vous choisissez de joindre. Zenlot demande l'accès à l'appareil photo ou aux photos seulement lorsque vous joignez un fichier.</li>
-    <li>Rapports de courtier importés : si vous importez un rapport d'historique MetaTrader 4 (MT4), nous lisons les transactions qu'il contient, le serveur de votre courtier, la devise du compte et un numéro de compte masqué. Nous ne conservons pas votre numéro de compte complet, seulement un code protégé à sens unique qui nous permet de reconnaître le même compte la prochaine fois.</li>
+    <li>Pièces jointes du journal : photos, captures d’écran et fichiers PDF que vous choisissez de joindre. Zenlot demande l’accès à l’appareil photo ou aux photos lorsque vous joignez un fichier depuis ces sources.</li>
+    <li>Rapports de courtier importés : lorsque l’importation MT4 est disponible et que vous téléversez un rapport d’historique, le fichier original peut contenir votre numéro de compte de courtage complet, le nom du courtier, la devise et les détails des transactions. Nous le conservons temporairement pour le traiter. Les données normalisées de l’importation conservent le numéro masqué et un identifiant protégé à sens unique pour reconnaître le même compte, et non le numéro complet.</li>
+    <li>Exportation de rapports : lorsque cette fonction est disponible, vous pouvez demander un fichier Excel (XLSX) contenant les données sélectionnées de l’historique des transactions, du journal, du calendrier ou des analyses pour la période choisie. Nous enregistrons la demande et conservons le fichier généré dans un espace privé Cloudflare R2. Nous envoyons un lien de téléchargement à l’adresse vérifiée de votre compte Zenlot. Le lien permet à lui seul d’accéder au fichier sans connexion, est valable jusqu’à 24 heures et est invalidé si la suppression du compte est demandée ou si l’adresse courriel ou les identifiants changent. Gardez le lien confidentiel. Les copies téléchargées restent sous votre contrôle.</li>
     <li>Données techniques et d'appareil : version de l'application, type d'appareil, système d'exploitation, jeton de notifications push, ainsi que l'adresse IP et les détails de l'appareil ou du navigateur enregistrés lors d'événements de sécurité du compte.</li>
     <li>Données d'utilisation et de diagnostic : fonctions utilisées, rapports de plantage et d'erreur, et données de performance (voir Analyses et diagnostics ci-dessous).</li>
     <li>Les messages que vous nous envoyez, comme vos commentaires et demandes d'assistance.</li>
@@ -112,6 +113,7 @@
     <li>Faire fonctionner votre compte et les fonctions de Zenlot, comme les vérifications de risque, les analyses, les rapports, le calendrier et votre journal.</li>
     <li>Rédiger le coaching IA et les commentaires sur le risque de vos transactions.</li>
     <li>Traiter les importations de transactions que vous lancez.</li>
+    <li>Générer les rapports que vous demandez et envoyer le lien de téléchargement à l’adresse vérifiée de votre compte.</li>
     <li>Envoyer les courriels liés au compte, comme la vérification de l'adresse, la réinitialisation du mot de passe, les alertes de sécurité et les avis de suppression de compte, et envoyer des courriels marketing seulement si vous y consentez.</li>
     <li>Envoyer les notifications push que vous activez.</li>
     <li>Comprendre comment Zenlot est utilisé, corriger les problèmes et améliorer l'application.</li>
@@ -138,7 +140,7 @@
   <!-- LEGAL-REVIEW: name the transactional email provider once confirmed. -->
   <ul>
     <li>Amazon Web Services (serveurs) et Prisma (hébergement de la base de données)</li>
-    <li>Cloudflare (stockage des pièces jointes et des rapports importés, et site zenlot.net)</li>
+    <li>Cloudflare (stockage privé des pièces jointes, des rapports importés et des fichiers Excel générés, et site zenlot.net)</li>
     <li>Anthropic et OpenAI (coaching IA)</li>
     <li>Mixpanel (analyses et relecture de session) et Sentry (rapports d'erreur)</li>
     <li>Notre fournisseur d'envoi de courriels (courriels de compte) et Loops (courriels marketing, seulement si vous y consentez)</li>
@@ -154,7 +156,7 @@
 
   <h2>7. Courriels</h2>
 
-  <p>Nous envoyons les courriels de compte nécessaires à l'utilisation de Zenlot, comme la vérification de l'adresse, la réinitialisation du mot de passe, les alertes de sécurité et les avis de suppression de compte. Les courriels marketing, comme les nouveautés du produit et les conseils de trading, sont facultatifs. Nous les envoyons seulement si vous y consentez, et vous pouvez vous désabonner à tout moment dans Préférences e-mail ou avec le lien de désabonnement de chaque courriel marketing. Pour ces courriels, nous ne communiquons à Loops que votre adresse courriel, un identifiant de compte et vos choix.</p>
+  <p>Nous envoyons les courriels de compte nécessaires à l’utilisation de Zenlot, comme la vérification de l’adresse, la réinitialisation du mot de passe, les alertes de sécurité, les avis de suppression de compte et les liens de téléchargement demandés. Les courriels marketing, comme les nouveautés du produit et les conseils de trading, sont facultatifs. Nous les envoyons seulement si vous y consentez, et vous pouvez vous désabonner à tout moment dans Préférences e-mail ou avec le lien de désabonnement de chaque courriel marketing. Pour ces courriels, nous ne communiquons à Loops que votre adresse courriel, un identifiant de compte et vos choix.</p>
 
   <h2>8. Le site zenlot.net et les témoins</h2>
 
@@ -169,7 +171,7 @@
   <h2>10. Durée de conservation</h2>
 
   <!-- LEGAL-REVIEW: no purge job exists for security logs; pick a period. -->
-  <p>Nous conservons vos renseignements tant que votre compte est ouvert. Lorsque vous supprimez votre compte, vous disposez de 30 jours pour changer d'avis. Ensuite, votre compte et les données qui y sont liées, y compris les transactions, journaux et pièces jointes, sont supprimés définitivement. Les fichiers de rapports importés sont supprimés dès qu'ils sont traités ou que l'importation est annulée. Certains registres de sécurité peuvent être conservés après la suppression d'un compte. La Politique de conservation des données dans l'application donne les détails. Voir <a href="/account-deletion/fr/">comment supprimer votre compte</a>.</p>
+  <p>Nous conservons les données de votre compte tant qu’il est ouvert. Lorsque vous demandez sa suppression, vous disposez de 30 jours pour l’annuler. Après ce délai, Zenlot traite la suppression définitive du compte et des données associées dans sa base de données. Les fichiers liés et les contacts marketing sont supprimés par des tâches en arrière-plan qui peuvent être relancées, ce qui peut prolonger la suppression des copies externes. Les fichiers de rapports importés sont normalement supprimés après le traitement ou l’annulation; ceux dont le traitement peut être réessayé peuvent être conservés jusqu’à la fin du traitement ou à leur expiration, et les suppressions en échec sont réessayées. Les aperçus d’importation non confirmés expirent normalement après 24 heures. Les liens d’exportation Excel expirent au plus tard après 24 heures; les fichiers sont programmés pour suppression, avec des vérifications et de nouvelles tentatives si nécessaire. Les métadonnées de la demande d’exportation sont normalement supprimées après 30 jours si le fichier a été supprimé, ou lors de la suppression du compte. Les enregistrements de nettoyage peuvent rester jusqu’à confirmation de la suppression du fichier. Certains registres de sécurité, sauvegardes et données détenues par des fournisseurs peuvent être conservés pour des motifs légitimes juridiques ou opérationnels. La Politique de conservation des données dans l’application donne les détails. Voir <a href="/account-deletion/fr/">comment supprimer votre compte</a>.</p>
 
   <h2>11. Sécurité des données</h2>
 
@@ -177,7 +179,7 @@
 
   <h2>12. Vos choix et vos droits</h2>
 
-  <p>Vous pouvez consulter et modifier la plupart de vos renseignements dans l'application, choisir les notifications et courriels marketing que vous recevez, et supprimer votre compte depuis votre profil. Vous pouvez aussi nous demander l'accès aux renseignements personnels que nous détenons sur vous, leur correction ou retirer votre consentement, sous réserve des limites prévues par la loi, en écrivant à <a class="email" href="mailto:info@zenlot.net">info@zenlot.net</a>. Selon votre lieu de résidence, la loi locale peut vous accorder d'autres droits, que nous respecterons lorsqu'ils s'appliquent.</p>
+  <p>Vous pouvez consulter et modifier la plupart de vos renseignements dans l'application, choisir les notifications et courriels marketing que vous recevez, et supprimer votre compte depuis votre profil. Vous pouvez aussi nous demander l'accès aux renseignements personnels que nous détenons sur vous, leur correction ou retirer votre consentement, sous réserve des limites prévues par la loi, en écrivant à <a class="email" href="mailto:support@zenlot.net">support@zenlot.net</a>. Selon votre lieu de résidence, la loi locale peut vous accorder d'autres droits, que nous respecterons lorsqu'ils s'appliquent.</p>
 
   <p>Si vous n'êtes pas satisfait de la façon dont nous traitons votre demande, vous pouvez communiquer avec le Commissariat à la protection de la vie privée du Canada.</p>
 
@@ -253,7 +255,7 @@
 
   <h2>17. Nous joindre</h2>
 
-  <p>Pour toute question ou demande concernant cette politique ou vos renseignements personnels, écrivez à <a class="email" href="mailto:info@zenlot.net">info@zenlot.net</a>.</p>
+  <p>Pour toute question ou demande concernant cette politique ou vos renseignements personnels, écrivez à <a class="email" href="mailto:support@zenlot.net">support@zenlot.net</a>.</p>
 
 </main>
 

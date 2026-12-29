@@ -81,7 +81,6 @@
     <h2>Supprimer votre compte Zenlot</h2>
     <p>
       Les utilisateurs peuvent demander la suppression de leur compte Zenlot et des données associées directement dans l'application.
-      Cette page est fournie pour répondre aux exigences de conformité du Google Play Store.
     </p>
 
     <div class="callout">
@@ -93,6 +92,7 @@
         <li>Sélectionnez <strong>Supprimer le compte</strong>.</li>
         <li>Suivez les étapes de confirmation affichées dans l'application.</li>
       </ol>
+      <p>Pour annuler pendant le délai de 30 jours, connectez-vous et accédez à Profil → Actions du compte → Annuler la suppression.</p>
     </div>
   </section>
 
@@ -100,7 +100,7 @@
     <h2>Supprimer les journaux de transactions et les logs de trades</h2>
     <p>
       Les utilisateurs peuvent supprimer des journaux de transactions et des logs de trades individuels à tout moment en
-      cliquant sur le bouton <strong>Supprimer</strong> sur l'entrée concernée.
+      utilisant l’action <strong>Supprimer</strong> sur l’entrée concernée. Pour une transaction avec une note, choisissez de conserver ou de supprimer la note selon les options affichées. Les fichiers qui ne sont plus liés à une entrée conservée sont programmés pour suppression.
     </p>
   </section>
 
@@ -113,8 +113,9 @@
       <li>Journaux de transactions</li>
       <li>Logs de trades</li>
       <li>Données de compte générées par l'utilisateur</li>
-      <li>Pièces jointes du journal (photos et captures d'écran)</li>
-      <li>Fichiers de rapports de courtier importés</li>
+      <li>Pièces jointes du journal (photos, captures d'écran et fichiers PDF)</li>
+      <li>Fichiers de rapports de courtier importés et historique des importations, si utilisés</li>
+      <li>Rapports Excel générés et demandes d’exportation, si utilisées</li>
     </ul>
   </section>
 
@@ -137,7 +138,7 @@
       <!-- LEGAL-REVIEW (SCRUM-104): no purge job exists for security logs, and backup retention is not set in code; pick periods. -->
       Lorsque vous supprimez votre compte, sa suppression est prévue dans
       <strong>30 jours</strong>, et vous pouvez l'annuler pendant ce délai.
-      Après 30 jours, votre compte et les données ci-dessus sont supprimés définitivement.
+      Après ce délai, Zenlot traite la suppression définitive du compte et des données associées dans sa base de données. La suppression des fichiers et chez les fournisseurs peut prendre plus de temps en cas de nouvelles tentatives. Si vous avez utilisé les courriels marketing, nous demandons la suppression de votre contact chez le fournisseur et vérifions celle-ci.
       Les registres de sécurité, comme les connexions et la suppression du compte, peuvent
       être conservés après la suppression pour enquêter sur les problèmes de sécurité et prévenir la fraude.
     </p>
@@ -146,8 +147,8 @@
   <section>
     <h2>Besoin d'aide ?</h2>
     <p>
-      Si vous ne pouvez pas accéder à l'application, contactez-nous à
-      <span class="email">info@zenlot.net</span>
+      Pour demander la suppression du compte sans accès à l’application ou obtenir de l’aide concernant une suppression en cours, contactez-nous à
+      <a class="email" href="mailto:support@zenlot.net">support@zenlot.net</a>
     </p>
   </section>
 
