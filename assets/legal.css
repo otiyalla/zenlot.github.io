@@ -89,6 +89,11 @@ a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{
 .footlinks a{color:var(--soft)}
 .note{font-size:12px!important;color:var(--soft)!important}
 
+/* Language menu arrow points up while the menu is open */
+.chev{display:block;transition:transform .15s ease}
+.language-picker[open] .chev{transform:rotate(180deg)}
+@media(prefers-reduced-motion:reduce){.chev{transition:none}}
+
 @media(max-width:1000px){.navrow{gap:12px}.topnav a{padding:8px 10px}}
 
 /* Phones: the header scrolls away so the policy gets the screen */
